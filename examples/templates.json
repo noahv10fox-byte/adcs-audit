@@ -1,0 +1,30 @@
+{
+  "templates": [
+    {
+      "name": "CorpUser",
+      "enroll_principals": ["Domain Users"],
+      "eku": ["Client Authentication", "Smart Card Logon"],
+      "manager_approval": false,
+      "enrollee_supplies_subject": true
+    },
+    {
+      "name": "WebServer",
+      "enroll_principals": ["Domain Computers", "WebAdmins"],
+      "eku": ["1.3.6.1.5.5.7.3.1"],
+      "manager_approval": true,
+      "enrollee_supplies_subject": false
+    },
+    {
+      "name": "LegacyVPN",
+      "enroll_principals": ["VPN Users"],
+      "eku": [],
+      "manager_approval": false
+    },
+    {
+      "name": "EnrollmentAgent",
+      "enroll_principals": ["Helpdesk"],
+      "eku": ["Certificate Request Agent"],
+      "manager_approval": false
+    }
+  ]
+}
