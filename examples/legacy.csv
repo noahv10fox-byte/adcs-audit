@@ -1,0 +1,3 @@
+name,enroll_principals,eku,manager_approval,enrollee_supplies_subject
+LegacySmartcard,Authenticated Users,Smart Card Logon,no,yes
+RestrictedAdmin,Domain Admins,Client Authentication,yes,no
